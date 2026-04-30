@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi 👋
 
 🎮 Junior Gameplay Programmer (Unity / Unreal Engine)
 
